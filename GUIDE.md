@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.5.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.6.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -396,18 +396,23 @@ On the same page, **On this phone** has every tour you have, with its stops, min
 
 Each tour has a map: its stops numbered in the order you walk them, how far it is and roughly how long on foot. Tap a number for the stop's name and **▶ Listen**; the stop being read is lit. **📍 Show where I am** tells you the nearest stop, and **🚶 The whole walk in Google Maps** opens the route. The map needs a signal; the tour does not.
 
+### The tour library
+
+Narrated tours that others have made, to download free. Go to **More** › **🎧 Narrated tours** › **🌍 Tour library**, or tap **＋** › **A narrated tour**. Those near your trips come first. Tap **⬇ Download**, and the tour is on your phone, with its map and in the book of the trip that goes there. No key is needed.
+
 ### Make your own tours in the Gemini app
 
-For anywhere, not only World Heritage sites: a city on foot, a garden, a museum. It uses your Gemini subscription (or the free Gemini app), not a key, so nothing is billed to one.
+For anywhere, not only World Heritage sites: a city on foot, a garden, a museum. Gemini writes it, in its own app, and MyWayshelf reads it to you. It needs no key, so nothing is billed to one.
 
-1. Go to **More** › **Your guide** › **🎧 Listen to the tours on this phone**, and tap **Make a tour in the Gemini app**.
-2. Say where, anything to include, how long and which guide, then tap **📋 Copy the request**. Paste it into Gemini and send it.
-3. When Gemini has finished, copy its whole answer, come back, paste it under *Bring the answer here* and tap **Read it**.
-4. Look through the stops, choose the trip it is for, and tap **＋ Add this tour**.
+1. Go to **More** › **🎧 Narrated tours** › **✨ Make your own tour**.
+2. **Say where.** Then tap **📋 Copy the request**. It is a message for Gemini, saying what to write and how to lay it out.
+3. **Give it to Gemini.** Tap **Open Gemini**, paste the message and send it. When Gemini has finished, tap the copy button at the top of its box of code. That box is the tour, in a form called JSON.
+4. **Paste the JSON.** Come back and tap **📋 Paste what I copied**, or paste it in the box.
+5. Look through the stops, choose the trip it is for, and tap **＋ Add this tour**.
 
 It joins your other tours and the trip's book, with a walking map, and pictures from Wikipedia where a stop has an article. Your phone's own voice reads it, free, with no signal. **🎙️ Record it** makes a natural voice with your Gemini **key**, which is billed. Or tap **🎧 Add a sound file** to keep a recording you made elsewhere, such as an Audio Overview from Gemini.
 
-**Making many?** Tap *Save it as a Gem* and copy the instructions into a new Gem at gemini.google.com. Then you only type a place.
+**Making many?** Save the request as a Gemini **skill**, a set of instructions that Gemini remembers (skills took the place of Gems). Tap *Save the request as a Gemini skill* and follow the steps. Then you only name a place, copy the JSON, and start at step 3.
 
 > Gemini can be wrong about a place, a date or where a stop is, so check the map before you set out. The words of your own tours are in your backups; recordings and sound files are not.
 
@@ -419,6 +424,8 @@ On the Tours page, tap **↗ Send it** under a tour. **Its recorded voice goes w
 - **📦 Send it as a file**: they tap **＋** › **Open a file**.
 
 You can send the tours your AI wrote for World Heritage sites too. A tour that arrives goes with the trip that visits that place, if they have one. *For which trip?* under the tour changes it.
+
+**To offer a tour to the library**, open *Offer it to the tour library* under **↗ Send it**. It goes to GitHub, where anyone can read it, and needs a free account there. Each tour is read before it is added, and not all are.
 
 ### Ask your guide
 

@@ -10,7 +10,7 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 ## Everything it does
 
-For version 1.4.2. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
+For version 1.5.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
 
 ### Your books
 
@@ -50,6 +50,8 @@ For version 1.4.2. *(AI)* means it needs your own key for Gemini, Claude or Chat
 - **Jasper or Celeste**: choose a guide, and give them a name, a face and a voice of your own.
 - **Hear your day** and **Hear your trip**: what lies ahead, read aloud.
 - **Tours of World Heritage sites**: the story and the sights in walking order, with a map. They play with no signal once they are on your phone.
+- **Your own tours of anywhere**, written in the Gemini app with your subscription and brought in, with a map and pictures. No key needed.
+- **Send a tour to anyone**, with its recorded voice, by link or as a file. They download it and need no key.
 - **What am I looking at?** Point the camera at a building, a painting, a plant or a sign. *(AI)*
 - **Ask a question**, typed *(AI)* or out loud in conversation *(Gemini)*.
 

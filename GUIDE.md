@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.4.2. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.5.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -395,6 +395,30 @@ On the same page, **On this phone** has every tour you have, with its stops, min
 #### The walking map
 
 Each tour has a map: its stops numbered in the order you walk them, how far it is and roughly how long on foot. Tap a number for the stop's name and **▶ Listen**; the stop being read is lit. **📍 Show where I am** tells you the nearest stop, and **🚶 The whole walk in Google Maps** opens the route. The map needs a signal; the tour does not.
+
+### Make your own tours in the Gemini app
+
+For anywhere, not only World Heritage sites: a city on foot, a garden, a museum. It uses your Gemini subscription (or the free Gemini app), not a key, so nothing is billed to one.
+
+1. Go to **More** › **Your guide** › **🎧 Listen to the tours on this phone**, and tap **Make a tour in the Gemini app**.
+2. Say where, anything to include, how long and which guide, then tap **📋 Copy the request**. Paste it into Gemini and send it.
+3. When Gemini has finished, copy its whole answer, come back, paste it under *Bring the answer here* and tap **Read it**.
+4. Look through the stops, choose the trip it is for, and tap **＋ Add this tour**.
+
+It joins your other tours and the trip's book, with a walking map, and pictures from Wikipedia where a stop has an article. Your phone's own voice reads it, free, with no signal. **🎙️ Record it** makes a natural voice with your Gemini **key**, which is billed. Or tap **🎧 Add a sound file** to keep a recording you made elsewhere, such as an Audio Overview from Gemini.
+
+**Making many?** Tap *Save it as a Gem* and copy the instructions into a new Gem at gemini.google.com. Then you only type a place.
+
+> Gemini can be wrong about a place, a date or where a stop is, so check the map before you set out. The words of your own tours are in your backups; recordings and sound files are not.
+
+### Send a tour to someone
+
+On the Tours page, tap **↗ Send it** under a tour. **Its recorded voice goes with it**, and any sound file you added, so they need no key and pay nothing. If you have not recorded it, they get the words, and their phone's own voice reads them.
+
+- **🔗 Make the link**: anyone with the link can download the tour, for 7, 30 or 90 days. It waits in your own Google Drive, locked. To stop it sooner, go to **More** › **Books you are sharing**.
+- **📦 Send it as a file**: they tap **＋** › **Open a file**.
+
+You can send the tours your AI wrote for World Heritage sites too. A tour that arrives goes with the trip that visits that place, if they have one. *For which trip?* under the tour changes it.
 
 ### Ask your guide
 

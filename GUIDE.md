@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.6.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.7.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -243,7 +243,7 @@ From the first day of your trip, MyWayshelf opens on **Home**, with everything y
 - **🎧 Hear your day**: your guide tells you what you will be doing and seeing today, and reads it aloud. See [Your guide and tours](#guide).
 - **✍️ Write my diary**: tell it how the day went. See [Memories](#memories).
 - **Where you are** and **Next stop**: the local time and weather in both places.
-- **What's next**: the next thing on your itinerary, then tonight's hotel with its address, phone and booking reference, then tomorrow.
+- **What's next**: the next thing on your itinerary, then tonight's hotel with its address, phone and booking reference, then tomorrow. Tours you put on the day are here too, with a button to start them: tap **🎧 Add a tour**, below it.
 - **📰 Local news**, **🍽️ Eat nearby**, **🆘 Emergency card** and **📷 What am I looking at?**
 - **Your travel documents**, and the trip's book and map.
 
@@ -395,6 +395,12 @@ On the same page, **On this phone** has every tour you have, with its stops, min
 #### The walking map
 
 Each tour has a map: its stops numbered in the order you walk them, how far it is and roughly how long on foot. Tap a number for the stop's name and **▶ Listen**; the stop being read is lit. **📍 Show where I am** tells you the nearest stop, and **🚶 The whole walk in Google Maps** opens the route. The map needs a signal; the tour does not.
+
+### Put a tour in your day
+
+Tap **🎧 Add a tour** on **Home** while you are away, or **＋ Add to a day of my trip** on any tour. Choose the day, and a time if you like. On that day the tour is in **What's next**, with **▶ Start the tour** and the way to its first stop. With no time, it is there all day. Tap **✓ Done** when you have been.
+
+It is in the trip's book too, where **Take it out of my plans** removes it.
 
 ### The tour library
 

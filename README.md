@@ -10,7 +10,7 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 ## Everything it does
 
-For version 1.6.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
+For version 1.7.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
 
 ### Your books
 
@@ -33,7 +33,7 @@ For version 1.6.0. *(AI)* means it needs your own key for Gemini, Claude or Chat
 
 ### While you are away
 
-- **What's next**: the next booking, tonight's hotel and tomorrow, on one page.
+- **What's next**: the next booking, tonight's hotel and tomorrow, on one page, with any tour you have put on the day, ready to start.
 - **Where you are and your next stop**: local time, the weather now and the forecast for the day you arrive.
 - **Money**: today's rate for where you are, and a converter.
 - **UV index**: now, the day's highest, and the hours to take care.

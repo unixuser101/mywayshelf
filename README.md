@@ -10,12 +10,12 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 ## Everything it does
 
-For version 1.4.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
+For version 1.4.1. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
 
 ### Your books
 
 - **A shelf of books**: every trip and every occasion is a book, with a cover, a story, days, photos and a back cover.
-- **Trips move by themselves**: from *Being planned* to *Coming up*, to Home on the first day, and to your memories after the last.
+- **Trips move by themselves**: a trip coming up moves to Home on its first day, and to your memories after its last.
 - **Twelve kinds of occasion**: births, milestones, graduations, engagements, weddings, anniversaries, birthdays, celebrations, family stories, your own life story, memorial books, and anything else.
 - **Coming round**: birthdays and anniversaries appear on Home in the month before.
 - **Hold a book down** to open, edit, send or delete it.
@@ -111,7 +111,7 @@ MyWayshelf is free and takes no money. If you link a key, that service may charg
 
 ## What it does not do
 
-- **It does not book anything.** It opens the airline, hotel or taxi app for you to do that.
+- **It does not book anything.** You book with the airline, hotel or taxi firm yourself.
 - **Two phones do not stay in step.** A book you send is a copy. If you change yours, send it again.
 - **It cannot recover a lost password.** Without it, nobody can open your backup.
 - **The earthquake alarm is not a warning.** It tells you after an earthquake has been reported.

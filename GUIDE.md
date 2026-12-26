@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.4.1. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.4.2. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.

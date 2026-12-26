@@ -10,7 +10,7 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 ## Everything it does
 
-For version 1.4.1. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
+For version 1.4.2. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
 
 ### Your books
 

@@ -14,3 +14,12 @@ ul{padding-left:22px}li{margin:5px 0}
 details{background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 16px}summary{font-weight:600;padding:14px 0;cursor:pointer}details p{margin:0 0 14px}
 .table{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:15.5px}th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}th{background:#f1ebdd}
 footer{border-top:1px solid var(--line);padding:22px 20px 40px;text-align:center;font-size:15px}.sha{font:12.5px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+.hero.small{padding:22px 20px 26px}.hero.small img{width:84px}.hero.small h1{font-size:36px}
+.guide h3{margin-top:28px}.guide h4{font:700 17px/1.35 Inter,system-ui,sans-serif;color:var(--navy);margin:22px 0 6px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}.toc a{background:#fff;border:1px solid var(--line);border-radius:22px;padding:9px 16px;font-size:16px;text-decoration:none}
+.gshots{display:flex;gap:6px;overflow-x:auto;margin:14px -20px 18px;padding:0 14px 6px;scroll-snap-type:x proximity}.gshots figure{flex:0 0 auto;margin:0;width:210px;scroll-snap-align:center;text-align:center;font-size:14.5px;line-height:1.35}.gshots img{width:210px;height:auto;display:block}
+details.topic{scroll-margin-top:8px}details.topic>summary{display:grid;grid-template-columns:34px 1fr;gap:0 6px;padding:14px 0}details.topic>summary::-webkit-details-marker{display:none}details.topic>summary>span{grid-row:span 2;font-size:23px;line-height:1.2}details.topic>summary b{font-size:18px;color:var(--navy);line-height:1.35}details.topic>summary small{font-weight:400;font-size:15px;line-height:1.4;color:#4c5b68}
+details.topic>.in{border-top:1px solid var(--line);padding:14px 0 10px;overflow-wrap:anywhere}details.topic>.in details{background:var(--cream)}.topic .gshots{margin:14px -16px 18px}
+.lead{font-size:18px;color:var(--navy)}.ui{font-weight:600;background:#eef4f7;border-radius:6px;padding:1px 6px}.tip{background:#eef6f9;border-left:4px solid var(--blue);border-radius:8px;padding:10px 14px;margin:14px 0}.tip p{margin:0}.tip.warn{background:#fff3c4;border-color:var(--gold)}
+.find label{display:block;font-weight:600;margin-bottom:4px}.find input{width:100%;font:inherit;padding:12px 14px;border:1px solid #b9c5ce;border-radius:12px;background:#fff}.hit{background:#fff1b8;border-radius:4px;box-shadow:0 0 0 4px #fff1b8}
+.topic .hit+.hit{box-shadow:none}

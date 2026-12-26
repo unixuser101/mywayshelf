@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MyWayshelf: privacy</title><meta name="theme-color" content="#0B1F3B"><link rel="icon" href="img/icon.png"><link rel="stylesheet" href="style.css"></head><body><main>
 <p style="padding-top:18px"><a href="./">‹ MyWayshelf</a></p><h1 style="font-size:38px">Privacy</h1><p>26 December 2026</p>
-<p>MyWayshelf is an Android app made by AstroTraveller. It has no accounts, no adverts and no tracking, and its maker receives none of what you put in it.</p>
-<h2>What stays on your phone</h2><p>Your trips, bookings, photos, diary, voice notes, documents, passport page and medical notes are kept on your phone. Deleting a book, or removing the app, deletes them from the phone. Backups and shared copies are separate, and are covered below.</p>
+<p>MyWayshelf is an app for Android phones, and for iPhones and other phones from its web address, made by AstroTraveller. It has no accounts, no adverts and no tracking, and its maker receives none of what you put in it.</p>
+<h2>What stays on your phone</h2><p>Your trips, bookings, photos, diary, voice notes, documents, passport page and medical notes are kept on your phone. Deleting a book, or removing the app, deletes them from the phone. On an iPhone, books in the Home Screen app and books in Safari are kept apart. Backups and shared copies are separate, and are covered below.</p>
 <h2>What is sent, and to whom</h2><p>The app asks these services directly from your phone. Each sees your internet address, and handles what it receives under its own policy.</p>
 <div class="table"><table><tr><th>Service</th><th>What it is for</th><th>What is sent</th></tr>
 <tr><td>Open-Meteo</td><td>Weather, UV and finding places</td><td>Place names and map positions, including yours if location is on</td></tr>
@@ -12,6 +12,7 @@
 <tr><td>GOV.UK, TravelHealthPro and other official travel advice</td><td>Entry rules, health and safety</td><td>The country</td></tr>
 <tr><td>Google News</td><td>Local headlines, when you ask</td><td>The place and country</td></tr>
 <tr><td>Wikipedia and Wikidata</td><td>Sights and tours</td><td>The sight's name or position</td></tr>
+<tr><td>Cloudflare, only if you use the web address (iPhone)</td><td>It hosts the app there, and passes on travel health and other official advice, flight and Tripadvisor requests that a browser cannot make itself</td><td>Those requests, with your own key if one is needed. They are passed on and not kept. Requests from one internet address are counted for a minute, so that nobody uses up the free service for everyone</td></tr>
 <tr><td>GitHub</td><td>This page, the download, and asking once a day if there is a newer version</td><td>Only that request</td></tr>
 <tr><td>Google Gemini, Claude or ChatGPT, only if you link one</td><td>Your guide, planning, diary help and covers</td><td>What the feature you use needs, which can include text, photos, sound and your rough position</td></tr>
 <tr><td>FlightAware or Tripadvisor, only if you link one</td><td>Flight status, places to eat</td><td>The flight and day, or a position, with your key</td></tr></table></div>
@@ -19,7 +20,7 @@
 <h2>Your location</h2><p>Location is used only if you allow it. While the app is open, it shows the local time, weather, UV and earthquakes, and where you are on a map. If you switch on the earthquake alarm, your last position, rounded to about 10 km, is sent about every 15 minutes, also while the app is closed, until you switch it off. The app does not follow your movements while it is closed.</p>
 <h2>Camera, photos and microphone</h2><p>These are used only when you choose to add a photo, record a voice note or talk to your guide. Talking to your guide sends the sound to Google Gemini, with your own key.</p>
 <h2>Backup</h2><p>If you set up a Google Drive backup, your books are locked on the phone with your password and stored in your own Drive. MyWayshelf can see only the files it made there. A backup saved as a file is locked only if you choose a password.</p>
-<h2>Sharing</h2><p>A book shared by link is locked on your phone and waits in your own Google Drive until you stop sharing or the link runs out. Anyone who has the whole link can open it, with the PIN if you set one. When someone opens it in a browser, the locked book passes through a small MyWayshelf web page hosted by Cloudflare, which does not keep it and cannot read it.</p>
+<h2>Sharing</h2><p>A book shared by link is locked on your phone and waits in your own Google Drive until you stop sharing or the link runs out. Anyone who has the whole link can open it, with the PIN if you set one. When someone opens it in a browser, the locked book passes through MyWayshelf's web address, hosted by Cloudflare, which does not keep it and cannot read it.</p>
 <h2>Your choices</h2><p>You can delete any book, turn off location, unlink a service, stop sharing or delete your backup at any time. The maker holds no copy, so there is nothing for them to hand over or remove.</p>
 <h2>Children</h2><p>MyWayshelf is for adults and is not directed at children.</p>
 <h2>Questions and changes</h2><p>Ask on the <a href="https://github.com/unixuser101/mywayshelf/issues">problem page</a>, which is public, so leave out anything personal. Any change to this policy is shown here with its date.</p>

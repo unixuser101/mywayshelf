@@ -1,6 +1,6 @@
 # MyWayshelf
 
-Your trips and memories, as books on a shelf. A free app for Android phones, with no account, no adverts and no tracking.
+Your trips and memories, as books on a shelf. A free app for iPhone and Android, with no account, no adverts and no tracking.
 
 **[Get it here](https://unixuser101.github.io/mywayshelf/)**, with pictures and how to install it. What it does with your information: [privacy](https://unixuser101.github.io/mywayshelf/privacy.html).
 

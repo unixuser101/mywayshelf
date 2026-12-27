@@ -1,0 +1,282 @@
+{
+ "v": 1,
+ "size": 188473616,
+ "files": [
+  {
+   "name": "ort.wasm.min.js",
+   "size": 53796,
+   "parts": [
+    {
+     "f": "1-ort-wasm-min-js-00.bin",
+     "size": 53796,
+     "sha": "b8a78c408c40da65fdc8ba0846f7b2948e92a4c6d6b23cc8e4165e428ad95443"
+    }
+   ]
+  },
+  {
+   "name": "ort-wasm-simd-threaded.mjs",
+   "size": 24738,
+   "parts": [
+    {
+     "f": "1-ort-wasm-simd-threaded-mjs-00.bin",
+     "size": 24738,
+     "sha": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+    }
+   ]
+  },
+  {
+   "name": "ort-wasm-simd-threaded.wasm",
+   "size": 14848852,
+   "parts": [
+    {
+     "f": "1-ort-wasm-simd-threaded-wasm-00.bin",
+     "size": 4194304,
+     "sha": "4ec07550116affcdd6fef0fd48899c993a7b8cc257915845ee95e41cf34e604d"
+    },
+    {
+     "f": "1-ort-wasm-simd-threaded-wasm-01.bin",
+     "size": 4194304,
+     "sha": "4678349d0ee768a367afba4daf9381df91d2ebc9723accbdfa66a582e332679a"
+    },
+    {
+     "f": "1-ort-wasm-simd-threaded-wasm-02.bin",
+     "size": 4194304,
+     "sha": "a325ea196ddb47a2f571e055874cbfa99b3cfec28ab5329d6ad4ee8f40f5671d"
+    },
+    {
+     "f": "1-ort-wasm-simd-threaded-wasm-03.bin",
+     "size": 2265940,
+     "sha": "079abd591c77c0f86a4d2e1b7c3dd32e8cc68c7e4b6b88a98663fc50e30c026e"
+    }
+   ]
+  },
+  {
+   "name": "british.words",
+   "size": 5962150,
+   "parts": [
+    {
+     "f": "1-british-words-00.bin",
+     "size": 4194304,
+     "sha": "b0a7023c5a31cec72b815ca6fc241ed9af11297f7ed32fd053b1293239092439"
+    },
+    {
+     "f": "1-british-words-01.bin",
+     "size": 1767846,
+     "sha": "086bd3f2e5e7d1a62eef5bb7981da13520afb75c732c6e4ae56396a6ba686870"
+    }
+   ]
+  },
+  {
+   "name": "british.voices",
+   "size": 4177920,
+   "parts": [
+    {
+     "f": "1-british-voices-00.bin",
+     "size": 4177920,
+     "sha": "464b61558cfa9e134adfa067106f155adc6c433788fd628edd4e136fb36284cc"
+    }
+   ]
+  },
+  {
+   "name": "british.onnx",
+   "size": 163406160,
+   "parts": [
+    {
+     "f": "1-british-onnx-00.bin",
+     "size": 4194304,
+     "sha": "b71ad976a465f0b4cadb48a4f549589b2c6bcdc5b3a974dda5769733ac5ed8bd"
+    },
+    {
+     "f": "1-british-onnx-01.bin",
+     "size": 4194304,
+     "sha": "bde9596a894b635c586ac309e49e930df4989e0d948c325a30f97d3ec0ab5bbb"
+    },
+    {
+     "f": "1-british-onnx-02.bin",
+     "size": 4194304,
+     "sha": "d2b7300ef4c9bcdfbfec80a25a2621ea3e76365cc1a8c31cedd675357e343bda"
+    },
+    {
+     "f": "1-british-onnx-03.bin",
+     "size": 4194304,
+     "sha": "7c9d8659e5fee3299bc9b9b8b9ccaed6cfae27a73b3e5dec7f8d9f8f00aff492"
+    },
+    {
+     "f": "1-british-onnx-04.bin",
+     "size": 4194304,
+     "sha": "56f7932cdb5ceecc5be6bbcd3acf8ce5dd04f4fee9f0a55fe2fd1e9f8d592516"
+    },
+    {
+     "f": "1-british-onnx-05.bin",
+     "size": 4194304,
+     "sha": "dc4d04b3942484b058420a3d9c5da605861c34727c5e013663e798b8e62247a4"
+    },
+    {
+     "f": "1-british-onnx-06.bin",
+     "size": 4194304,
+     "sha": "bbbff868229e868b206f2d84a6ee346c68ddec0d36f5e4f29b95847634f41ea9"
+    },
+    {
+     "f": "1-british-onnx-07.bin",
+     "size": 4194304,
+     "sha": "abd01b37282b54bce2185f21ef0d446982c42e8f9f7e38b60c0f2457d2a9f5e0"
+    },
+    {
+     "f": "1-british-onnx-08.bin",
+     "size": 4194304,
+     "sha": "0eb540ff653543eea8558f6e55bf2e507585fdf78fb4793012293ec77e59a9a8"
+    },
+    {
+     "f": "1-british-onnx-09.bin",
+     "size": 4194304,
+     "sha": "94e876be0ea161b14e8536eb61edd2d51e8dc00581fccfb685c0ea59b86e6bb8"
+    },
+    {
+     "f": "1-british-onnx-10.bin",
+     "size": 4194304,
+     "sha": "9c67b9d7d6d42ebdaad9bf7b34b874303f8f7315977c2609583e218bcc102b95"
+    },
+    {
+     "f": "1-british-onnx-11.bin",
+     "size": 4194304,
+     "sha": "6bb8f503f94018fa1f4dbc03ee9d8f20a30723200ad6d747e7af79e8d4357b93"
+    },
+    {
+     "f": "1-british-onnx-12.bin",
+     "size": 4194304,
+     "sha": "cc712e71af917b66bad045e90e7843b97cec59bf2494d529c4cf01d17d02c9cb"
+    },
+    {
+     "f": "1-british-onnx-13.bin",
+     "size": 4194304,
+     "sha": "c33515c47b735cf4e9cb23b9e0900886cd87a432f911bbfa99e6393cc9d415db"
+    },
+    {
+     "f": "1-british-onnx-14.bin",
+     "size": 4194304,
+     "sha": "4b57d220c9878177aa5e1b766b82623ac8de6730ac05baf72ce60d5187f2ea0c"
+    },
+    {
+     "f": "1-british-onnx-15.bin",
+     "size": 4194304,
+     "sha": "649df9c09133ae17300f479516f540c6c37313b6a4dcdedfb6fe90da699487f9"
+    },
+    {
+     "f": "1-british-onnx-16.bin",
+     "size": 4194304,
+     "sha": "53837cd7505dff51df51f56286a06efad6057de9037858a0f34bc8a73e8373e8"
+    },
+    {
+     "f": "1-british-onnx-17.bin",
+     "size": 4194304,
+     "sha": "4d9c7c68b83a0a40cb09ed76f2071293358fc612d6f784414e2f0c0dc9554dc9"
+    },
+    {
+     "f": "1-british-onnx-18.bin",
+     "size": 4194304,
+     "sha": "068b7ec804732f16acdb34369e75ceec3ac9156fa6f69b6e6cec4534faf9ff3d"
+    },
+    {
+     "f": "1-british-onnx-19.bin",
+     "size": 4194304,
+     "sha": "be2f046e6c059f9fc7ab277a99c0d530aa047f1e41736bd3db4c6dd8af4e7c88"
+    },
+    {
+     "f": "1-british-onnx-20.bin",
+     "size": 4194304,
+     "sha": "6ef11a66c75eeea9d6d2ab7e188acb0795b8c7a07daebc14b109aa7e79279379"
+    },
+    {
+     "f": "1-british-onnx-21.bin",
+     "size": 4194304,
+     "sha": "3324377d616784b6bbddce3ad49e9032c3d8626f4f1b1f96b573e83617c77bcd"
+    },
+    {
+     "f": "1-british-onnx-22.bin",
+     "size": 4194304,
+     "sha": "925c03b172bf162ef14e1dbd2e26754e0add662e36dcc868e496155690e43bb5"
+    },
+    {
+     "f": "1-british-onnx-23.bin",
+     "size": 4194304,
+     "sha": "b03aa983af14e216522a88f09378eaa0b7d1e10af047f8b90dfc007107176b37"
+    },
+    {
+     "f": "1-british-onnx-24.bin",
+     "size": 4194304,
+     "sha": "151e21904cf95ebb9333febae92d5a3fdd9a5dc766aa3487eafd039bab6da778"
+    },
+    {
+     "f": "1-british-onnx-25.bin",
+     "size": 4194304,
+     "sha": "bee63e197102df2ca1236cfa1ad41cce8a40ccd078433a440fe9b3a83132c8bc"
+    },
+    {
+     "f": "1-british-onnx-26.bin",
+     "size": 4194304,
+     "sha": "8a411a5ce76175a50afaed08bbc75b24f3ac573e4d639b9548540efe7eda27bd"
+    },
+    {
+     "f": "1-british-onnx-27.bin",
+     "size": 4194304,
+     "sha": "9b4d87494cb30e06389901458002f63824df6734caf47484df72bcbbcf4af0a7"
+    },
+    {
+     "f": "1-british-onnx-28.bin",
+     "size": 4194304,
+     "sha": "59a1fec794b2bb0010804ccf1d417fb198143faf3b78df45fb6d714af034ae47"
+    },
+    {
+     "f": "1-british-onnx-29.bin",
+     "size": 4194304,
+     "sha": "e1ac23f395d01023ebd07904be7886314fbd89788b541c3b1af1d34185099271"
+    },
+    {
+     "f": "1-british-onnx-30.bin",
+     "size": 4194304,
+     "sha": "24a7d620130275d0e78f6f998108b7b8292312c9061ed71c2bde624c9c2ffc67"
+    },
+    {
+     "f": "1-british-onnx-31.bin",
+     "size": 4194304,
+     "sha": "98c7000db4e2e5e418ef00bb2c97972440b360202dd20f75b6bc564464724277"
+    },
+    {
+     "f": "1-british-onnx-32.bin",
+     "size": 4194304,
+     "sha": "e2a69ae24cbcb8b29373d7872109a29c8cdbf7984dca0bdd17c7fe5c66ff7c57"
+    },
+    {
+     "f": "1-british-onnx-33.bin",
+     "size": 4194304,
+     "sha": "8ef07735f927f0acbede67da2f7b381999eb47d181374fcf7bd7c6e154f6b669"
+    },
+    {
+     "f": "1-british-onnx-34.bin",
+     "size": 4194304,
+     "sha": "a55c1a25dcf8d0a039827e49f22ae83eeaedee02e9b503fd0414697c1dc9cc90"
+    },
+    {
+     "f": "1-british-onnx-35.bin",
+     "size": 4194304,
+     "sha": "4e2bd63d885c42cc255147d0f18a1264c26a6aa4a1ce455559959d01257ff29f"
+    },
+    {
+     "f": "1-british-onnx-36.bin",
+     "size": 4194304,
+     "sha": "fc5c1898e0dabd9af2bf51eb9e57772a8c0efbaf04217b16282717368a84d239"
+    },
+    {
+     "f": "1-british-onnx-37.bin",
+     "size": 4194304,
+     "sha": "0d80e80c5cf3b26af9d2c65cff34c16627e8315b3a5cae914756c71092843649"
+    },
+    {
+     "f": "1-british-onnx-38.bin",
+     "size": 4022608,
+     "sha": "7d23a78aee494740e78f847e916149defdf2ffdeb5805550c148f2cc98b8874f"
+    }
+   ]
+  }
+ ]
+}

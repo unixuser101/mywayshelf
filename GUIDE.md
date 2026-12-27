@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.11.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.12.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -425,9 +425,11 @@ For anywhere, not only World Heritage sites: a city on foot, a garden, a museum.
 
 It joins your other tours and the trip's book, with a walking map, and pictures from Wikipedia where a stop has an article. A voice on your phone reads it, free, with no signal. Tap **🎙️ Record it** to have it ready to play with the phone in your pocket; it says so first if that would use a key. Or tap **🎧 Add a sound file** to keep a recording you made elsewhere, such as an Audio Overview from Gemini.
 
-**Making many?** Save the request as a Gemini **skill**, a set of instructions that Gemini remembers (skills took the place of Gems). Tap *Save the request as a Gemini skill* and follow the steps. Then you only name a place, copy the JSON, and start at step 3.
+**Opening times and prices.** Gemini looks them up for the stops you would go into. They are at the top of the tour and with each stop, with the day they were checked and a link to look up today's. They are not read aloud, as they change. To add them to a tour you already have, or to correct one at the door, open the tour and tap **🎟️ Add opening times and prices**. Type them in, or have Gemini look them up and paste its answer.
 
-> Gemini can be wrong about a place, a date or where a stop is, so check the map before you set out. The words of your own tours are in your backups; recordings and sound files are not.
+**Making many?** Save the request as a Gemini **skill**, a set of instructions that Gemini remembers (skills took the place of Gems). Tap *Save the request as a Gemini skill* and follow the steps. Then you only name a place, copy the JSON, and start at step 3. A skill saved before version 1.12 does not ask for opening times and prices: copy the instructions again and put them in its place.
+
+> Gemini can be wrong about a place, a date, a price or where a stop is, so check the map, and the opening times, before you set out. The words of your own tours are in your backups; recordings and sound files are not.
 
 ### Send a tour to someone
 

@@ -6,17 +6,18 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 **[Get it here](https://unixuser101.github.io/mywayshelf/)** · **[How to use it, with pictures and a search](https://unixuser101.github.io/mywayshelf/guide.html)** ([or read it here](GUIDE.md)) · **[Privacy](https://unixuser101.github.io/mywayshelf/privacy.html)**
 
-<p><img src="img/guide/home.webp" width="190" alt="Home, while you are away"> <img src="img/guide/trips.webp" width="190" alt="Your trips on their shelves"> <img src="img/guide/occasions.webp" width="190" alt="Life&#x27;s occasions"> <img src="img/guide/stamps.webp" width="190" alt="Your passport stamps"></p>
+<p><img src="img/guide/home.webp" width="190" alt="Home, while you are away"> <img src="img/guide/trips.webp" width="190" alt="Your trips on their shelves"> <img src="img/guide/occasions.webp" width="190" alt="MyWay: your own shelves"> <img src="img/guide/stamps.webp" width="190" alt="Your passport stamps"></p>
 
 ## Everything it does
 
-For version 1.10.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
+For version 1.11.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
 
 ### Your books
 
-- **A shelf of books**: every trip and every occasion is a book, with a cover, a story, days, photos and a back cover.
+- **A shelf of books**: every trip, and anything else you want to keep, is a book, with a cover, a story, days, photos and a back cover.
 - **Trips move by themselves**: a trip coming up moves to Home on its first day, and to your memories after its last.
-- **Twelve kinds of occasion**: births, milestones, graduations, engagements, weddings, anniversaries, birthdays, celebrations, family stories, your own life story, memorial books, and anything else.
+- **MyWay, your own shelves**: make them, name them, give each a picture, and put them in order. Any book can stand on one, a trip too. Deleting a shelf keeps its books.
+- **Books about anything**, such as a hobby, a garden or a project, and special ones for births, milestones, graduations, engagements, weddings, anniversaries, birthdays, celebrations, family stories, your own life story and those you remember.
 - **Coming round**: birthdays and anniversaries appear on Home in the month before.
 - **Hold a book down** to open, edit, send or delete it.
 

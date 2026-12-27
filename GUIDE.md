@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.10.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.11.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -8,7 +8,7 @@ For version 1.10.0. The same guide is inside the app (**More**, then **Help and 
 - 🎧 [Your guide and tours](#guide): Hear your day and your trip, and a guide at every World Heritage site.
 - ✈️ [Wish I was there](#wish): The best time to go somewhere, and the shape of your next adventure.
 - 📸 [Memories](#memories): The trips you have been on: the story, photos and a travel diary, drafted for you if you like.
-- 🎂 [Life's moments](#life-moments): Births, weddings, birthdays, graduations, and those we remember.
+- 📚 [MyWay: your own shelves](#life-moments): For your hobbies, your family, and life's big days.
 - 🛂 [Travel documents](#documents): Passports, visas and insurance, with the dates they run out.
 - 🗺️ [Maps, weather and time](#maps-and-weather): Your journeys on a map, flights airport to airport, and the local time, weather and money.
 - 💾 [Backup, sharing and invites](#backup-and-sharing): Keep a backup, send a trip to someone, and invite family and friends.
@@ -58,7 +58,7 @@ The tabs along the bottom take you to:
 
 - **Home**: what is happening now. While you are away, everything for the trip is here: the weather today and tomorrow, what is next, and small buttons for the rest. They are your day read aloud (🎧), your diary (✍️), the trip's book (📖) and map (🗺️), places to eat (🍽️), tours (🚶), local news (📰), *What am I looking at?* (📷), your documents (🛂) and the emergency card (🆘). Some appear only when they can be used. Dates coming round show here too.
 - **Trips**: **Wish I was there**, which finds the best time for the next one, holidays coming up and being planned, your memories on their shelf, your passport and the map of your journeys. A trip moves along by itself as its dates come and go: to Home on its first day, and to your memories when it ends.
-- **Occasions**: births, weddings, birthdays and the other moments of life, each on its own shelf.
+- **MyWay**: shelves you make and name yourself, for your hobbies, your family or life's big days.
 - **Shared**: links you have sent, and **Invite family and friends**.
 - **More**: invites, your passport, your travel documents and sharing books. Under *Settings*, tap a row to open it: backup, your guide, connections and the rest.
 
@@ -92,7 +92,7 @@ Do you live in one country on another's passport? Set **Home** to where you live
 
 The **flag** on the cover is your real passport's. Tap it to choose another country's, or none.
 
-After that, MyWayshelf opens on your passport, or on **Home** while you are away on a trip. Your picture sits in the top corner of every page: tap it to come back here. Your passport is on **Trips** too, and **Home**, **Trips** and **Occasions** at the bottom take you to what is happening now and to your books.
+After that, MyWayshelf opens on your passport, or on **Home** while you are away on a trip. Your picture sits in the top corner of every page: tap it to come back here. Your passport is on **Trips** too, and **Home**, **Trips** and **MyWay** at the bottom take you to what is happening now and to your books.
 
 The cover carries your name, your title (see [World 100](#passport)) and every badge you have earned, pinned on in gold, silver or bronze.
 
@@ -314,7 +314,7 @@ Or have your AI **paint a cover**: with a Gemini or OpenAI key linked, tap **Pai
 
 ### Hold a book down
 
-On **Trips** or **Occasions**, press and hold any book (a trip being planned, a wish, a memory) for a menu: **Open**, **Edit**, **Send to a friend** or **Delete**. Deleting asks first, and takes the book and its photos off this phone. A shared book someone else looks after says **Remove from my shelf** instead.
+On **Trips** or **MyWay**, press and hold any book (a trip being planned, a wish, a memory) for a menu: **Open**, **Edit**, **Put on a MyWay shelf**, **Send to a friend** or **Delete**. Deleting asks first, and takes the book and its photos off this phone. A shared book someone else looks after says **Remove from my shelf** instead.
 
 ### Change what kind of book it is
 
@@ -585,25 +585,39 @@ If you remember the route, add days as you would for a trip: where you went each
 
 <a id="life-moments"></a>
 
-## 🎂 Life's moments
+## 📚 MyWay: your own shelves
 
-Not every chapter is a holiday. A new baby, a wedding, a milestone birthday or a life remembered each gets a book, and a shelf of its own.
+Not every chapter is a holiday. MyWay holds shelves you make and name yourself, for a hobby, your family, a new baby, a wedding or a life remembered.
 
-<p><img src="img/guide/occasions.webp" width="190" alt="Occasions"></p>
+<p><img src="img/guide/occasions.webp" width="190" alt="MyWay"></p>
 
-### Add a moment
+### Make a shelf
 
-1. Tap **＋**. Under *Life's moments*, choose what it is: a birth, a first or a milestone, a graduation, an engagement, a wedding, an anniversary, a birthday, a celebration or occasion, a family story, your own life story (a *living legacy*), something else, or *Forever Remembered* (a memorial book).
+1. Open **MyWay** and tap **＋ New shelf**. On an empty page you can also tap one of the ideas, such as *Hobbies*.
+2. Give it a name, choose its picture, and tap **Make the shelf**.
+3. Tap the **＋** beside its name to add a new book, or to tick books you already have. A trip can stand on a shelf too: it stays on **Trips** as well.
+
+### Rename, move or delete a shelf
+
+Tap **⋯** beside its name. **Rename** changes its name and its picture, and **Move up** and **Move down** change the order. **Delete this shelf** never deletes a book: you choose which shelf its books go to, or none for now. Books on no shelf are at the foot of the page.
+
+To move one book, press and hold it and tap **Move to another shelf**, or choose *Which shelf is it on?* in its **Edit**.
+
+Your shelves are yours alone: they are in your backups, but a book you send to someone does not say which shelf it was on.
+
+### Add a book
+
+1. Tap **＋**. Under *MyWay*, choose what it is: **a book about anything** (a hobby, your garden, a project), a birth, a first or a milestone, a graduation, an engagement, a wedding, an anniversary, a birthday, a celebration or occasion, a family story, your own life story (a *living legacy*), or *Forever Remembered* (a memorial book).
 2. Give it a title, who it is about, and its date. The form uses the right words: *Baby's name* and *Born on* for a birth, *The couple* and *Wedding day* for a wedding, *Born* and *Died* for someone remembered.
 3. Add where it happened, who was there, the story and your photos.
 
 Not sure of the date? Write roughly when, such as *Spring 1975*.
 
-### A shelf for each part of life
+### Life's big days
 
-Life's moments sit on five shelves, on **Occasions**: **Births & growing up**, **Weddings & relationships**, **Celebrations & occasions**, **Family stories & heritage**, and **Forever Remembered**, which comes last and is shown more quietly. Trips have their own shelves on **Trips**.
+If you have a shelf for **Births & growing up**, **Weddings & relationships**, **Celebrations & occasions**, **Family stories & heritage** or **Forever Remembered**, new books of that kind go on it by themselves, whatever you have renamed it to. If you used MyWayshelf before MyWay, your books are on these shelves, where they were.
 
-**A living legacy** is your own life story, written while you are here: memories, lessons, family history and messages for those who come after you. It sits with family stories, apart from Forever Remembered.
+**A living legacy** is your own life story, written while you are here: memories, lessons, family history and messages for those who come after you.
 
 ### Coming round each year
 
@@ -911,7 +925,7 @@ Mostly, but not blindly. Your guide starts from your itinerary and Wikipedia, an
 
 **Is MyWayshelf only for holidays?**
 
-No. Alongside your trips you can keep a book for each of life's moments: births, weddings, anniversaries, birthdays, graduations, special occasions and those we remember, each on its own shelf. See [Life's moments](#life-moments).
+No. On MyWay you make your own shelves, for your hobbies, your family or anything else, and keep a book for each thing that matters: a project, a birth, a wedding, a birthday, someone you remember. See [MyWay](#life-moments).
 
 **Does it work with no signal?**
 

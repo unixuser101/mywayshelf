@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.9.1. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.9.2. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -56,8 +56,8 @@ Tap **Set up your traveller's passport** on **Home**: your name, your home count
 
 The tabs along the bottom take you to:
 
-- **Home**: what is happening now. While you are away, everything for the trip is here: your day read aloud, what is next, the weather and news, places to eat nearby, its book and its map, and your travel documents. **Wish I was there**, at the foot, finds the best time for the next one. Dates coming round show here too.
-- **Trips**: wishes, holidays coming up and being planned, your memories on their shelf, your passport and the map of your journeys. A trip moves along by itself as its dates come and go: to Home on its first day, and to your memories when it ends.
+- **Home**: what is happening now. While you are away, everything for the trip is here: the weather today and tomorrow, what is next, and small buttons for the rest. They are your day read aloud (🎧), your diary (✍️), the trip's book (📖) and map (🗺️), places to eat (🍽️), tours (🚶), local news (📰), *What am I looking at?* (📷), your documents (🛂) and the emergency card (🆘). Some appear only when they can be used. Dates coming round show here too.
+- **Trips**: **Wish I was there**, which finds the best time for the next one, holidays coming up and being planned, your memories on their shelf, your passport and the map of your journeys. A trip moves along by itself as its dates come and go: to Home on its first day, and to your memories when it ends.
 - **Occasions**: births, weddings, birthdays and the other moments of life, each on its own shelf.
 - **Shared**: links you have sent, and **Invite family and friends**.
 - **More**: invites, your passport, your travel documents and sharing books. Under *Settings*, tap a row to open it: backup, your guide, connections and the rest.
@@ -70,7 +70,7 @@ MyWayshelf is free and needs no account. If you link your own Gemini, Claude or 
 
 ### Bring your family
 
-Tap **Invite family and friends** (in **More**, on the **Shared** tab or at the foot of **Home**) to send MyWayshelf by WhatsApp, email or a link, or to show a QR code for them to scan. Each person gets their own shelf and passport on their own phone, and you can share books with them.
+Tap **Invite family and friends** (in **More** or on the **Shared** tab) to send MyWayshelf by WhatsApp, email or a link, or to show a QR code for them to scan. Each person gets their own shelf and passport on their own phone, and you can share books with them.
 
 ### Updates
 
@@ -228,7 +228,7 @@ It uses the country set as **Real passport** in your [traveller's passport](#pas
 
 ### Emergency card
 
-Tap **🆘 Emergency card** on **Home** while you are away, or in **My documents**. It works with no signal once MyWayshelf has read the country's numbers, which it does by itself before and during a trip. It has:
+Tap **🆘 SOS card** on **Home** while you are away, or **Emergency card** in **My documents**. It works with no signal once MyWayshelf has read the country's numbers, which it does by itself before and during a trip. It has:
 
 - the **emergency numbers** of the country you are in, from GOV.UK. Tap one to call;
 - **where I am**: your position, to read out or send, and the nearest hospital or pharmacy on the map;
@@ -273,7 +273,7 @@ Choose your app under the button. Uber, Lyft and Gett take the place straight in
 
 ### Eat nearby
 
-Tap **🍽️ Eat nearby** on your hotel, on a day in the book, or on **Home** beside Local news. Choose the meal, near the hotel or **Where I am**, and a short walk or a taxi ride, then tap **🍽️ Find places**. It needs a signal. There are three places to look:
+Tap **🍽️ Eat nearby** on your hotel, on a day in the book, or **🍽️ Eat** on **Home**. Choose the meal, near the hotel or **Where I am**, and a short walk or a taxi ride, then tap **🍽️ Find places**. It needs a signal. There are three places to look:
 
 - **Google Maps**, with your own Gemini key: say what you want or want to avoid, such as "local food, not touristy", and Gemini picks about six places, with why it chose each and what to order. Only places it found on Google Maps are shown.
 - **Tripadvisor**, with your own Tripadvisor key: the ten places nearby that its travellers rate best, with their ratings and reviews.
@@ -362,7 +362,7 @@ Without them, your phone's own voice reads.
 
 ### Hear your day
 
-While you are away, tap **🎧 Hear your day** on **Home**, under *You are away now*. Your guide reads you today's page of the itinerary in order: where you are, the times, and what each booking says. It is free, and works with no signal.
+While you are away, tap **🎧 My day** on **Home**. Your guide reads you today's page of the itinerary in order: where you are, the times, and what each booking says. It is free, and works with no signal.
 
 - **Want more?** With an AI linked, tap **✨ Have Gemini tell it** (or your own AI) at the bottom. Your guide then adds the story of each sight and what to look for, and has ideas for a free day. This uses your key: a few cents.
 - Tap **▶** beside a part to hear only that one, or simply read it.
@@ -405,7 +405,7 @@ Each tour has a map: its stops numbered in the order you walk them, how far it i
 
 ### Put a tour in your day
 
-Tap **🎧 Add a tour** on **Home** while you are away, or **＋ Add to a day of my trip** on any tour. Choose the day, and a time if you like. On that day the tour is in **What's next**, with **▶ Start the tour** and the way to its first stop. With no time, it is there all day. Tap **✓ Done** when you have been.
+Tap **🚶 Tour** on **Home** while you are away, or **＋ Add to a day of my trip** on any tour. Choose the day, and a time if you like. On that day the tour is in **What's next**, with **▶ Start the tour** and the way to its first stop. With no time, it is there all day. Tap **✓ Done** when you have been.
 
 It is in the trip's book too, where **Take it out of my plans** removes it.
 
@@ -466,7 +466,7 @@ Somewhere you dream of going, flexible on dates? MyWayshelf finds the best time 
 
 ### Start a wish
 
-1. On **Home**, tap **Wish I was there** at the bottom.
+1. Tap **Trips**, then **Wish I was there**.
 2. Add the countries you are dreaming of, for example Australia and New Zealand. Not sure where? Tap **Surprise me** for three ideas, somewhere you have not been yet.
 3. Say when it could be (from and to), how long you would like, what you enjoy, and what you would rather avoid: heat, cold, rainy months, or crowds and school holidays.
 4. Tap **Find the best time**.
@@ -555,7 +555,7 @@ Tap **＋ Add a diary entry** for each moment worth keeping: the date, where you
 
 #### Have the first draft written for you
 
-1. Tap **✍️ Write my diary** on **Home** while you are away, or beside **＋ Add a diary entry** on the trip's edit page.
+1. Tap **✍️ Diary** on **Home** while you are away, or **✍️ Write my diary** beside **＋ Add a diary entry** on the trip's edit page.
 2. Choose the day, and untick anything from the itinerary you did not do.
 3. Say a few words about it: the best bit, what surprised you, what went wrong. Tap **🎙️ Say it** to speak instead of type.
 4. Add photos if you like, choose **Short** or **A full page**, and tap **✍️ Write it for me**.
@@ -621,7 +621,7 @@ Your passports, visas and insurance in one place, ready for every trip and reada
 
 ### Add a document
 
-1. On **Home**, tap **My documents** (or **More** › **My travel documents**).
+1. On **Home**, tap **My documents**, or 🛂 **Papers** while you are away (or **More** › **My travel documents**).
 2. Under *Add a document*, choose what it is: a passport, a visa or ESTA, travel insurance, a ticket or booking, or something else.
 3. Say whose it is and, if it has one, the date it **expires**.
 4. Tap **Choose a photo or PDF** and pick it from your phone, or take a photo.
@@ -685,7 +685,7 @@ The earthquakes, of magnitude 2.5 and over, come from the EMSC, a European centr
 
 ### A trip under way
 
-While a trip is under way, **Home** and the trip's book show two cards:
+While a trip is under way, two lines at the top of **Home** show the weather **today** and **tomorrow**: where you will be, the high and low, and the chance of rain (💧). The trip's book shows two cards:
 
 - **Where you are**: today's place, its local time, how many hours ahead or behind your phone it is, and the weather now. On a day you move on, it stays the last place until you have gone: by where your phone is, when it is showing the bar above, or else until the day's flight, train or boat has left.
 - **Next stop**: the next place on your trip, its local time, and the forecast for the day you arrive (from about two weeks ahead).

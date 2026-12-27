@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.9.3. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.10.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -438,7 +438,21 @@ On the Tours page, tap **↗ Send it** under a tour. **Its recorded voice goes w
 
 You can send the tours your AI wrote for World Heritage sites too. A tour that arrives goes with the trip that visits that place, if they have one. *For which trip?* under the tour changes it.
 
-**To offer a tour to the library**, open *Offer it to the tour library* under **↗ Send it**. It goes to GitHub, where anyone can read it, and needs a free account there. Each tour is read before it is added, and not all are.
+<a id="publish"></a>
+
+### Publish a tour for everyone
+
+Put a tour you made in the **Tour library**, for anyone to download. No account is needed.
+
+1. On the Tours page, tap **🌍 Publish** under your tour.
+2. Add a name to show with it, or leave that empty.
+3. Tick that you made it and that there is nothing personal in it, then tap **🌍 Publish it**.
+
+Each tour is read before anyone sees it, which can take a day or two, and not all are added. The Tours page says how yours is getting on and, once it is in, how many times it has been downloaded. The words and the places on the map are sent, not your recording: each person hears it in the voice on their own phone.
+
+**Change or take back** sends a new version, or takes the tour out. Those who have already downloaded it keep their copy. The proof that the tour is yours is on your phone and in your backups, so keep a backup.
+
+Something wrong with a tour in the library? Tap **Report** beside it.
 
 ### Ask your guide
 

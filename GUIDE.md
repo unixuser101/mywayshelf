@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.9.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.9.1. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -348,15 +348,13 @@ In **More** › **Your guide**, choose **Jasper**, a calm, dry-witted English ge
 
 #### The voice
 
-**Get the better voices.** Natural voices that live on your phone. They are free, need no key and work with no signal. There are two sets, and you can have both:
+**Get the better voices.** Eight British voices that live on your phone. They are free, need no key and work with no signal.
 
-- **Quick voices:** ten of them, about 160 MB.
-- **British voices:** eight of them, about 190 MB. The most natural, and slower to make.
 1. On Wi-Fi, go to **More** › **Your guide** and tap **Get the better voices**.
-2. Tap **⬇ Download** under a set. If it stops, tap it again and it goes on from there.
-3. Tap **▶ Hear** beside each voice, and choose one for Jasper and one for Celeste.
+2. Tap **⬇ Download the voices**, about 190 MB, once. If it stops, tap it again and it goes on from there.
+3. Tap **▶ Hear** beside a voice to listen, and **Use** to choose it: one for Jasper and one for Celeste.
 
-They then read your tours, **Hear your day** and **Hear your trip**. The page says how long your phone takes to make a minute of speech. If that is longer than saying it, as it may be on an iPhone, your day is recorded first and played after. Before a walk, tap **🎙️ Record it** under a tour, so that it plays with the phone in your pocket. To free the space, tap **🗑️ Remove** under a set. They are computer voices: if you send someone a tour in one, please say so.
+The one in use reads your tours, **Hear your day** and **Hear your trip**. The page says how long your phone takes to make a minute of speech. If that is longer than saying it, as it may be on an iPhone, your day is recorded first and played after. Before a walk, tap **🎙️ Record it** under a tour, so that it plays with the phone in your pocket. To free the space, tap **🗑️ Remove the voices**. They are computer voices: if you send someone a tour in one, please say so.
 
 Without them, your phone's own voice reads.
 
@@ -943,7 +941,7 @@ Only if you ask it to. The local time, weather and money under the header start 
 
 **My guide sounds like a robot. Can I change the voice?**
 
-Yes. That is your phone's own voice. Go to **More** › **Your guide** › **Get the better voices**: natural ones, British among them, free, with no key. See [Your guide and tours](#guide).
+Yes. That is your phone's own voice. Go to **More** › **Your guide** › **Get the better voices**: eight British ones, free, with no key. See [Your guide and tours](#guide).
 
 **How do I delete a book?**
 

@@ -10,7 +10,7 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 ## Everything it does
 
-For version 1.7.1. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
+For version 1.8.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
 
 ### Your books
 
@@ -48,7 +48,8 @@ For version 1.7.1. *(AI)* means it needs your own key for Gemini, Claude or Chat
 ### Your guide
 
 - **Jasper or Celeste**: choose a guide, and give them a name, a face and a voice of your own.
-- **Hear your day** and **Hear your trip**: what lies ahead, read aloud.
+- **Hear your day** and **Hear your trip**: what lies ahead, read aloud, free.
+- **Ten better voices**, downloaded once to your phone. They are free, need no key and work with no signal.
 - **Tours of World Heritage sites**: the story and the sights in walking order, with a map. They play with no signal once they are on your phone.
 - **Your own tours of anywhere**, written in the Gemini app with your subscription and brought in, with a map and pictures. No key needed.
 - **A tour library**: tours others have made, to download free.
@@ -107,10 +108,10 @@ Nearly everything is the same on both. These are the differences:
 
 |  | Works with no signal | Needs a signal |
 | --- | --- | --- |
-| **Free, with no key** | Your books, photos, diary, passport, documents and PDFs. The emergency card, tours and your day once they are on your phone | The map, weather, UV, money, earthquakes, news, travel advice, visa rules, Eat nearby from OpenStreetMap, backup to Drive and sharing by link |
+| **Free, with no key** | Your books, photos, diary, passport, documents and PDFs. The emergency card, your day read aloud, and tours once they are on your phone | The map, weather, UV, money, earthquakes, news, travel advice, visa rules, Eat nearby from OpenStreetMap, backup to Drive and sharing by link |
 | **With a key of your own** | Tours and recordings already made | Anything that asks an AI, live flight details and Tripadvisor |
 
-MyWayshelf is free and takes no money. If you link a key, that service may charge you for what you use, and **More** › **Usage and costs** shows roughly how much.
+MyWayshelf is free and takes no money. A key is used only when you tap something that needs it. If you link one, that service may charge you for what you use, and **More** › **Usage and costs** shows roughly how much.
 
 ## What it does not do
 

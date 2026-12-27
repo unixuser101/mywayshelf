@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.7.1. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.8.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -334,7 +334,7 @@ Jasper or Celeste reads you your day, tells you what lies ahead on the trip, and
 - **🎧 Hear**, at the top of a trip's book: the whole trip, from today to its last day.
 - **Tours** of the World Heritage sites on your trips: the site's story, then its sights in walking order.
 
-Without any key, tours are Wikipedia's own words, your day and trip are put together from the itinerary, and your phone's voice reads them. Link an AI such as Gemini and your guide tells all three in their own words, in a natural recorded voice. See [AI and other keys](#connections).
+All three are free, and need no key. Tours are Wikipedia's own words, your day and trip are put together from the itinerary, and a voice on your phone reads them. With an AI linked, you can also ask your guide to tell any of them in their own words. **Your key is used only when you tap something that says so.** See [AI and other keys](#connections).
 
 > An AI can make mistakes. Go by the itinerary for times and bookings, by the site's own notices for opening hours, tickets and safety, and check a date or a name that matters.
 
@@ -346,24 +346,31 @@ In **More** › **Your guide**, choose **Jasper**, a calm, dry-witted English ge
 - give them a **face**: tap **📷 A picture of Jasper** and choose any picture. It is shown round wherever your guide appears, and stays on your phone. **Remove** brings back the emblem;
 - pick the **voice**, and tap **▶ Hear Jasper** to try it. To compare the two guides side by side, use **Hear Jasper** and **Hear Celeste** on the Tours page.
 
-#### A natural voice, with no signal
+#### The voice
 
-With Gemini linked, choose **Tours read in** › **Gemini's natural voice**, and one of its voices. Everything your guide tells is then recorded on your phone, about 2 MB a minute, so it plays like an audio guide with no signal. ChatGPT can record too, until OpenAI retires its speech models on 6 January 2027. Otherwise your phone's own voice reads, a different one for each guide where the phone has more than one.
+**Get the better voices.** Ten natural voices, five of a woman and five of a man, can live on your phone. They are free, need no key and work with no signal.
 
-Each recording is checked as it is made. If one stops before the end of its words it is asked for again, and if it still will not come whole, the phone's voice reads that part instead.
+1. On Wi-Fi, go to **More** › **Your guide** and tap **Get the better voices**.
+2. Tap **⬇ Download the voices**, about 160 MB, once. If it stops, tap it again and it goes on from there.
+3. Tap **▶ Hear** beside each voice, and choose one for Jasper and one for Celeste.
+
+They then read your tours, **Hear your day** and **Hear your trip**. A slower phone records first and plays after. Before a walk, tap **🎙️ Record it** under a tour, so that it plays with the phone in your pocket. To free the space, tap **🗑️ Remove the voices** on the same page. They are computer voices: if you send someone a tour in one, please say so.
+
+Without them, your phone's own voice reads.
+
+**With a key.** Gemini can record a tour in its own voices. Choose it under **Read by**, then tap **Make it again** › **A new recording only** on a tour. It costs one or two US cents a minute, and is used only for tours you record. ChatGPT can record too, until OpenAI retires its speech models on 6 January 2027. Each recording is checked as it is made. If one stops before the end of its words it is asked for again, and if it still will not come whole, the phone's voice reads that part instead.
 
 ### Hear your day
 
-While you are away, tap **🎧 Hear your day** on **Home**, under *You are away now*. Your guide reads today's page of the itinerary and tells you about it in order: the times, and for each sight what you will be seeing, its story and what to look for.
+While you are away, tap **🎧 Hear your day** on **Home**, under *You are away now*. Your guide reads you today's page of the itinerary in order: where you are, the times, and what each booking says. It is free, and works with no signal.
 
-- The first tap of the day makes it, in a minute or two. The next one plays it. It works with no signal once made, so make it over breakfast on the hotel's Wi-Fi.
-- Where the itinerary says little (a place, or just "walking tour"), your guide fills it out from what they know. On a day with nothing booked, they have ideas for you.
+- **Want more?** With an AI linked, tap **✨ Have Gemini tell it** (or your own AI) at the bottom. Your guide then adds the story of each sight and what to look for, and has ideas for a free day. This uses your key: a few cents.
 - Tap **▶** beside a part to hear only that one, or simply read it.
 - If today's plans change, tap **↻ Make it fresh**. Tomorrow's takes its place.
 
 ### Hear your trip
 
-Open the trip's book and tap **🎧 Hear** at the top, beside **Share**. Your guide tells you what lies ahead, place by place: the journeys, where you stay, what you will be doing and something to look forward to. It is there for a trip coming up too, until its last day. When the itinerary changes, or some days have gone by, it offers **↻ Make it fresh**.
+Open the trip's book and tap **🎧 Hear** at the top, beside **Share**. Your guide tells you what lies ahead, place by place: the journeys, where you stay and what you will be doing. It is there for a trip coming up too, until its last day. When the itinerary changes, or some days have gone by, it offers **↻ Make it fresh**.
 
 Both are told by the guide, and in the voice, chosen in **More** › **Your guide**. Change either and they offer to follow.
 
@@ -376,21 +383,21 @@ Open the trip and scroll to **World Heritage on this trip**, or tap the band tha
 Go to **More** › **Your guide** › **🎧 Listen to the tours on this phone**. Under **Make tours** are the World Heritage sites on your trips to come, and which are already on your phone.
 
 1. Tick the ones you want.
-2. Choose the **guide**, who **writes** it (your AI, or Wikipedia's own words for free), the **model** (each with its price) and the **voice**.
+2. Choose the **guide**, the **words** (Wikipedia's own, free, or written by your AI with your key) and the **voice**.
 3. Tap **⬇ Make**.
 
-Each tour keeps the guide it was made with, so you can have Jasper at one site and Celeste at another. Your AI starts from Wikipedia's articles on the site and its stops, and adds what it knows itself.
+Each tour keeps the guide it was made with, so you can have Jasper at one site and Celeste at another. If you choose your AI, it starts from Wikipedia's articles on the site and its stops, and adds what it knows itself.
 
-**By themselves.** Tours also download on Wi-Fi in the week before a trip, and while you are away. **⬇ Download tours now** fetches them at once. To keep your phone light, untick **Also download a trip's tours by themselves**: then they are made only when you choose them.
+**By themselves.** Free tours, in Wikipedia's words, also download on Wi-Fi in the week before a trip, and while you are away. No key is used. **⬇ Download tours now** fetches them at once. To keep your phone light, untick **Also download a trip's tours by themselves**: then they are made only when you choose them.
 
 #### Listen before you go
 
 On the same page, **On this phone** has every tour you have, with its stops, minutes and words, who wrote it and in what voice.
 
 - **▶ Play it all** plays it right through, with pause, back and next, on the lock screen too. Open **Every part** to play or read one part.
-- **✨ Have Gemini improve it** (or your own AI) appears on a tour still in Wikipedia's words, to have it written properly.
+- **✨ Have Gemini improve it** (or your own AI) appears on a tour still in Wikipedia's words, to have it written properly. This uses your key.
 - **↻ Make it again** gives a tour **new words and a new recording**, or **a new recording only**. The old one stays until the new one is whole.
-- **🗑️** deletes it. A tour you delete is never brought back by itself: choose it under **Make tours** to have it again.
+- **🗑️ Delete** deletes it. It is on the tour's own page too, at the bottom. A tour you delete is never brought back by itself: choose it under **Make tours** to have it again.
 
 #### The walking map
 
@@ -416,7 +423,7 @@ For anywhere, not only World Heritage sites: a city on foot, a garden, a museum.
 4. **Paste the JSON.** Come back and tap **📋 Paste what I copied**, or paste it in the box.
 5. Look through the stops, choose the trip it is for, and tap **＋ Add this tour**.
 
-It joins your other tours and the trip's book, with a walking map, and pictures from Wikipedia where a stop has an article. Your phone's own voice reads it, free, with no signal. **🎙️ Record it** makes a natural voice with your Gemini **key**, which is billed. Or tap **🎧 Add a sound file** to keep a recording you made elsewhere, such as an Audio Overview from Gemini.
+It joins your other tours and the trip's book, with a walking map, and pictures from Wikipedia where a stop has an article. A voice on your phone reads it, free, with no signal. Tap **🎙️ Record it** to have it ready to play with the phone in your pocket; it says so first if that would use a key. Or tap **🎧 Add a sound file** to keep a recording you made elsewhere, such as an Audio Overview from Gemini.
 
 **Making many?** Save the request as a Gemini **skill**, a set of instructions that Gemini remembers (skills took the place of Gems). Tap *Save the request as a Gemini skill* and follow the steps. Then you only name a place, copy the JSON, and start at step 3.
 
@@ -424,7 +431,7 @@ It joins your other tours and the trip's book, with a walking map, and pictures 
 
 ### Send a tour to someone
 
-On the Tours page, tap **↗ Send it** under a tour. **Its recorded voice goes with it**, and any sound file you added, so they need no key and pay nothing. If you have not recorded it, they get the words, and their phone's own voice reads them.
+On the Tours page, tap **↗ Send it** under a tour. **Its recorded voice goes with it**, and any sound file you added, so they need no key and pay nothing. If you have not recorded it, tap **🎙️ Record it** first. Otherwise they get the words, and a voice on their own phone reads them.
 
 - **🔗 Make the link**: anyone with the link can download the tour, for 7, 30 or 90 days. It waits in your own Google Drive, locked. To stop it sooner, go to **More** › **Books you are sharing**.
 - **📦 Send it as a file**: they tap **＋** › **Open a file**.
@@ -815,7 +822,7 @@ If you link only one, make it **Gemini**: it does everything an AI does in MyWay
 | Bookings read from a photo or PDF | Yes | Yes | Yes |
 | What am I looking at? | Yes | Yes | Yes |
 | Eat nearby, from Google Maps | Yes | No | No |
-| A natural recorded voice | Yes | No | Until 6 January 2027 |
+| Tours recorded in its own voices | Yes | No | Until 6 January 2027 |
 | Paint a cover | Yes | No | Yes |
 | Talk to your guide, out loud | Yes | No | No |
 
@@ -855,7 +862,7 @@ Each service charges your own account, or uses its free allowance. MyWayshelf ta
 
 ### What is sent
 
-Only what a question needs, straight from your phone to the service, and only when you use it (tours also download by themselves, if you leave that on). For example, **Hear your day** sends today's page of the itinerary, but not your booking reference and price lines, documents or diary. Anything typed into the description of a day or a booking goes with it, so keep private details out of those.
+Only what a question needs, straight from your phone to the service, and only when you tap something that says it uses your key. For example, asking your AI to tell **Hear your day** sends today's page of the itinerary, but not your booking reference and price lines, documents or diary. Anything typed into the description of a day or a booking goes with it, so keep private details out of those.
 
 ### If something goes wrong
 
@@ -934,7 +941,7 @@ Only if you ask it to. The local time, weather and money under the header start 
 
 **My guide sounds like a robot. Can I change the voice?**
 
-That is your phone's own voice. For a natural one, link Gemini in **Connections**, then choose **Tours read in** › **Gemini's natural voice** in **More** › **Your guide**. For tours you already have, tap **↻ Make it again** › **A new recording only**. See [Your guide and tours](#guide).
+Yes. That is your phone's own voice. Go to **More** › **Your guide** › **Get the better voices**: ten natural ones, free, with no key. See [Your guide and tours](#guide).
 
 **How do I delete a book?**
 

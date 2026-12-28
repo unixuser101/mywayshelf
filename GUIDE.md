@@ -174,7 +174,7 @@ Your passport is on your phone, and included in [Save a backup](#backup-and-shar
 
 A trip is a book with a day for each day of the holiday, and your bookings on the days they happen.
 
-<p><img src="img/guide/day.webp" width="190" alt="A day of a trip"> <img src="img/guide/next.webp" width="190" alt="What&#x27;s next"> <img src="img/guide/booking.webp" width="190" alt="A booking read from a photo"> <img src="img/guide/before.webp" width="190" alt="Before you go"> <img src="img/guide/flightcard.webp" width="190" alt="A flight on the day"> <img src="img/guide/eat.webp" width="190" alt="Eat nearby"> <img src="img/guide/sos.webp" width="190" alt="The emergency card"> <img src="img/guide/news.webp" width="190" alt="Local news"></p>
+<p><img src="img/guide/day.webp" width="190" alt="A day of a trip"> <img src="img/guide/plan.webp" width="190" alt="Adding a flight"> <img src="img/guide/next.webp" width="190" alt="What&#x27;s next"> <img src="img/guide/remind.webp" width="190" alt="Reminders"> <img src="img/guide/booking.webp" width="190" alt="A booking read from a photo"> <img src="img/guide/before.webp" width="190" alt="Before you go"> <img src="img/guide/flightcard.webp" width="190" alt="A flight on the day"> <img src="img/guide/eat.webp" width="190" alt="Eat nearby"> <img src="img/guide/sos.webp" width="190" alt="The emergency card"> <img src="img/guide/news.webp" width="190" alt="Local news"></p>
 
 ### Add a trip
 
@@ -228,7 +228,7 @@ It uses the country set as **Real passport** in your [traveller's passport](#pas
 
 ### Emergency card
 
-Tap **🆘 SOS card** on **Home** while you are away, or **Emergency card** in **My documents**. It works with no signal once MyWayshelf has read the country's numbers, which it does by itself before and during a trip. It has:
+Tap **🆘 SOS** on **Home** while you are away, or **Emergency card** in **My documents**. It works with no signal once MyWayshelf has read the country's numbers, which it does by itself before and during a trip. It has:
 
 - the **emergency numbers** of the country you are in, from GOV.UK. Tap one to call;
 - **where I am**: your position, to read out or send, and the nearest hospital or pharmacy on the map;
@@ -332,7 +332,7 @@ At the top of **Edit**, *What kind of book is it?* switches between a trip, a tr
 
 Jasper or Celeste reads you your day, tells you what lies ahead on the trip, and shows you round every World Heritage site on it.
 
-<p><img src="img/guide/hearday.webp" width="190" alt="Hear your day"> <img src="img/guide/tours.webp" width="190" alt="A tour on your phone"> <img src="img/guide/talk.webp" width="190" alt="Talking to your guide"> <img src="img/guide/look.webp" width="190" alt="What am I looking at?"></p>
+<p><img src="img/guide/hearday.webp" width="190" alt="Hear your day"> <img src="img/guide/tours.webp" width="190" alt="A tour on your phone"> <img src="img/guide/prices.webp" width="190" alt="Opening times and prices"> <img src="img/guide/library.webp" width="190" alt="The tour library"> <img src="img/guide/talk.webp" width="190" alt="Talking to your guide"> <img src="img/guide/look.webp" width="190" alt="What am I looking at?"></p>
 
 ### The three things your guide does
 

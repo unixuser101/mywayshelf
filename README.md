@@ -6,7 +6,7 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 **[Get it here](https://unixuser101.github.io/mywayshelf/)** · **[How to use it, with pictures and a search](https://unixuser101.github.io/mywayshelf/guide.html)** ([or read it here](GUIDE.md)) · **[Privacy](https://unixuser101.github.io/mywayshelf/privacy.html)**
 
-<p><img src="img/guide/home.webp" width="190" alt="Home, while you are away"> <img src="img/guide/trips.webp" width="190" alt="Your trips on their shelves"> <img src="img/guide/occasions.webp" width="190" alt="MyWay: your own shelves"> <img src="img/guide/stamps.webp" width="190" alt="Your passport stamps"></p>
+<p><img src="img/guide/home.webp" width="190" alt="Home, while you are away"> <img src="img/guide/trips.webp" width="190" alt="Your trips on their shelves"> <img src="img/guide/occasions.webp" width="190" alt="MyWay: your own shelves"> <img src="img/guide/remind.webp" width="190" alt="Reminders for the day"> <img src="img/guide/prices.webp" width="190" alt="A tour&#x27;s opening times and prices"> <img src="img/guide/stamps.webp" width="190" alt="Your passport stamps"></p>
 
 ## Everything it does
 
@@ -26,7 +26,7 @@ For version 1.13.0. *(AI)* means it needs your own key for Gemini, Claude or Cha
 - **Day by day**: one tap makes a day for each date. Each has a place, a title, words, a photo and its bookings.
 - **Eleven kinds of booking**: flights, hotels, excursions, transfers, car hire, trains, coaches, cruises, ferries, restaurants and other plans, with references, addresses, phone numbers and links.
 - **Add your own** flight, hotel or plan to any day, on a trip that was sent to you as well.
-- **Bookings read for you**: from a photo, a PDF or a pasted email, for you to check before they are added. *(AI)*
+- **Bookings read for you**: from a photo in your gallery, a PDF or a pasted email, for you to check before they are added. *(AI)*
 - **Before you go**: passport, visa and vaccine rules from official pages, for British, Spanish, American and Canadian passports, and a check of your passport's expiry date.
 - **Wish I was there**: the best months to go, from three years of real weather. It works for several countries at once.
 - **Seasons, costs, highlights and a drafted itinerary** for a wish, with every World Heritage site on the way. *(AI for the drafting)*
@@ -105,6 +105,7 @@ Nearly everything is the same on both. These are the differences:
 | Needs | Android 10 or later | A recent iPhone, using Safari |
 | New versions | It tells you, and you install them | By themselves |
 | Backup to Google Drive | By itself on Wi-Fi, after the first one | With a tap, when it reminds you |
+| Reminders | Your phone tells you, with the app closed | You put them in your calendar, which tells you |
 | Earthquake alarm | Yes | No, but the list is there |
 | Travel news headlines | In the app | A button opens Google News |
 
@@ -112,7 +113,7 @@ Nearly everything is the same on both. These are the differences:
 
 |  | Works with no signal | Needs a signal |
 | --- | --- | --- |
-| **Free, with no key** | Your books, photos, diary, passport, documents and PDFs. The emergency card, your day read aloud, and tours once they are on your phone | The map, weather, UV, money, earthquakes, news, travel advice, visa rules, Eat nearby from OpenStreetMap, backup to Drive and sharing by link |
+| **Free, with no key** | Your books, photos, diary, passport, documents and PDFs. Your reminders, the emergency card, your day read aloud, and tours once they are on your phone | The map, weather, UV, money, earthquakes, news, travel advice, visa rules, Eat nearby from OpenStreetMap, the tour library, backup to Drive and sharing by link |
 | **With a key of your own** | Tours and recordings already made | Anything that asks an AI, live flight details and Tripadvisor |
 
 MyWayshelf is free and takes no money. A key is used only when you tap something that needs it. If you link one, that service may charge you for what you use, and **More** › **Usage and costs** shows roughly how much.
@@ -122,6 +123,8 @@ MyWayshelf is free and takes no money. A key is used only when you tap something
 - **It does not book anything.** You book with the airline, hotel or taxi firm yourself.
 - **Two phones do not stay in step.** A book you send is a copy. If you change yours, send it again.
 - **It cannot recover a lost password.** Without it, nobody can open your backup.
+- **Reminders are not an alarm clock.** Some phones close apps to save battery. For a flight or an early start, set your phone's own alarm as well.
+- **Opening times and prices can be out of date.** Each shows the day it was checked. Check again before you go.
 - **The earthquake alarm is not a warning.** It tells you after an earthquake has been reported.
 - **AI makes mistakes.** Check times, bookings, allergies and anything that matters. Visa and health rules change, so check the official pages.
 - **It has not been tried on every phone.** The iPhone version is newer than the Android one. If something is wrong, please [say so](https://github.com/unixuser101/mywayshelf/issues).

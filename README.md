@@ -10,7 +10,7 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 ## Everything it does
 
-For version 1.12.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
+For version 1.13.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
 
 ### Your books
 
@@ -25,6 +25,7 @@ For version 1.12.0. *(AI)* means it needs your own key for Gemini, Claude or Cha
 
 - **Day by day**: one tap makes a day for each date. Each has a place, a title, words, a photo and its bookings.
 - **Eleven kinds of booking**: flights, hotels, excursions, transfers, car hire, trains, coaches, cruises, ferries, restaurants and other plans, with references, addresses, phone numbers and links.
+- **Add your own** flight, hotel or plan to any day, on a trip that was sent to you as well.
 - **Bookings read for you**: from a photo, a PDF or a pasted email, for you to check before they are added. *(AI)*
 - **Before you go**: passport, visa and vaccine rules from official pages, for British, Spanish, American and Canadian passports, and a check of your passport's expiry date.
 - **Wish I was there**: the best months to go, from three years of real weather. It works for several countries at once.
@@ -34,7 +35,8 @@ For version 1.12.0. *(AI)* means it needs your own key for Gemini, Claude or Cha
 
 ### While you are away
 
-- **What's next**: the next booking, tonight's hotel and tomorrow, on one page, with any tour you have put on the day, ready to start.
+- **What's next**: the next booking, tonight's hotel and tomorrow, on one page, with any tour you have put on the day, ready to start. A flight still to come today is always there.
+- **Reminders**: as many as you like for each day, from your bookings or your own words. On Android your phone tells you with the app closed and no signal; on an iPhone, put them in your calendar.
 - **Where you are and your next stop**: local time, the weather now and the forecast for the day you arrive.
 - **Money**: today's rate for where you are, and a converter.
 - **UV index**: now, the day's highest, and the hours to take care.

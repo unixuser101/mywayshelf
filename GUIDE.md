@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.12.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.13.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -204,7 +204,7 @@ Each shows on the day as its own line, easy to find at a check-in desk. A **link
 
 With your own AI linked, you do not have to type a booking in. Tap **＋** and choose **A booking, from a photo or PDF**, or tap **📄 Add from a photo or PDF** when you edit a trip.
 
-1. Take a photo of the ticket, choose a photo or PDF from your phone, or paste the words of a confirmation email.
+1. Take a photo of the ticket, choose one from your phone's photos, choose a PDF or another file, or paste the words of a confirmation email.
 2. Tap **Read it**. Your AI picks out each flight, hotel, tour or table.
 3. **Check every booking against the original**, dates and times above all, and correct anything that is wrong. Untick any you do not want.
 4. Choose the trip, or a new one, and tap **＋ Add**. Each goes on its own day, in time order.
@@ -247,7 +247,13 @@ From the first day of your trip, MyWayshelf opens on **Home**, with everything y
 - **📰 Local news**, **🍽️ Eat nearby**, **🆘 Emergency card** and **📷 What am I looking at?**
 - **Your travel documents**, and the trip's book and map.
 
-What's next goes by the times on your bookings, such as *Departs 10:40* or *Check-in 3pm*, so remember to write them in.
+What's next goes by the times on your bookings, such as *Departs 10:40* or *Check-in 3pm*, so remember to write them in. A flight still to come today is always there, whatever comes before it.
+
+**Something missing?** Open the book and tap **＋ Add a flight or plan** under the day, or tap **＋** on Home, then **A flight, hotel or plan**. It works on a trip that was sent to you as well, and stays when that trip is updated. **✏️ Change** and **Take it out of my plans** are under each one you added.
+
+**Reminders.** Tap **⏰ Remind** on **Home**, or the clock beside any day in the book. Add one from your plans, such as three hours before a flight or a list of tomorrow's plans the evening before, or type your own time and words. A day can have as many as you like. If you change a booking's time, its reminder moves with it.
+
+In the Android app they come with the app closed and with no signal, by the time your phone shows. The first time, your phone asks whether it may send notifications: say yes. On an iPhone or a computer, tap **📅 Put them in my calendar** and your calendar will remind you. For a flight or an early start, set your phone's own alarm as well.
 
 The trip is also at the top of **Trips**, on a shelf called **Away now**. After its last day it joins your memories by itself, ready for your photos and diary.
 
@@ -654,7 +660,7 @@ Your passports, visas and insurance in one place, ready for every trip and reada
 1. On **Home**, tap **My documents**, or 🛂 **Papers** while you are away (or **More** › **My travel documents**).
 2. Under *Add a document*, choose what it is: a passport, a visa or ESTA, travel insurance, a ticket or booking, or something else.
 3. Say whose it is and, if it has one, the date it **expires**.
-4. Tap **Choose a photo or PDF** and pick it from your phone, or take a photo.
+4. Tap **🖼️ From my photos** or **📄 A PDF or file**, and pick it.
 
 Documents are grouped by kind. Tap one to see it full size. Once a document's expiry date has passed, it is marked **Expired** in red.
 

@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.14.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.15.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -417,7 +417,7 @@ It is in the trip's book too, where **Take it out of my plans** removes it.
 
 ### The tour library
 
-Narrated tours that others have made, to download free. Go to **More** › **🎧 Narrated tours** › **🌍 Tour library**, or tap **＋** › **A narrated tour**. Those near your trips come first. Tap **⬇ Download**, and the tour is on your phone, with its map and in the book of the trip that goes there. No key is needed.
+Narrated tours that others have made, to download free. Go to **More** › **🎧 Narrated tours** › **🌍 Tour library**, or tap **＋** › **A narrated tour**. Those near your trips come first. Tap **⬇ Download**, and the tour is on your phone, with its map and in the book of the trip that goes there. No key is needed. If a tour you have is changed later, **↻ Get the new version** is beside it in the library.
 
 ### Make your own tours in the Gemini app
 

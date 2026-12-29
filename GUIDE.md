@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.13.1. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.14.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -434,6 +434,8 @@ It joins your other tours and the trip's book, with a walking map, and pictures 
 **Opening times and prices.** Gemini looks them up for the stops you would go into. They are at the top of the tour and with each stop, with the day they were checked and a link to look up today's. They are not read aloud, as they change. To add them to a tour you already have, or to correct one at the door, open the tour and tap **🎟️ Add opening times and prices**. Type them in, or have Gemini look them up and paste its answer.
 
 **Making many?** Save the request as a Gemini **skill**, a set of instructions that Gemini remembers (skills took the place of Gems). Tap *Save the request as a Gemini skill* and follow the steps. Then you only name a place, copy the JSON, and start at step 3. A skill saved before version 1.12 does not ask for opening times and prices: copy the instructions again and put them in its place.
+
+**Have a batch of tour files?** On the Tours page, tap **📂 Add tour files you have already**, then **📂 Choose the files**. They can be on your phone or in Google Drive: hold your finger on one, then tap the others. You see each tour before it is added, can untick any, and are told of those you have already. If a stop has no place on the map, **📍 Look for them** searches OpenStreetMap; tick the ones it has right. They all go on your own phone, and **🌍 Publish** is still one at a time.
 
 > Gemini can be wrong about a place, a date, a price or where a stop is, so check the map, and the opening times, before you set out. The words of your own tours are in your backups; recordings and sound files are not.
 

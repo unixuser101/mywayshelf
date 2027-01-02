@@ -10,7 +10,7 @@ Your trips and memories, as books on a shelf. A free app for iPhone and Android,
 
 ## Everything it does
 
-For version 1.16.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
+For version 1.17.0. *(AI)* means it needs your own key for Gemini, Claude or ChatGPT. Everything else works without one.
 
 ### Your books
 
@@ -56,6 +56,7 @@ For version 1.16.0. *(AI)* means it needs your own key for Gemini, Claude or Cha
 - **Tours of World Heritage sites**: the story and the sights in walking order, with a map. They play with no signal once they are on your phone.
 - **Your own tours of anywhere**, written in the Gemini app with your subscription and brought in, with a map and pictures. No key needed.
 - **Opening times and prices** on your own tours: looked up by Gemini or typed in by you, each with the day it was checked.
+- **Two phones in step**: link yours with your partner's, Android or iPhone, and trips, photos and plans are on both. Keep any book to yourself.
 - **A tour library**: tours others have made, to download free. Find one by site, by country or by how near it is. Publish your own for everyone with one button and no account.
 - **Add many tours at once**: choose a batch of tour files, from the phone or Google Drive, and look them over before they are added.
 - **Send a tour to anyone**, with its recorded voice, by link or as a file. They download it and need no key.

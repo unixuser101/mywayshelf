@@ -1,6 +1,6 @@
 # How to use MyWayshelf
 
-For version 1.16.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
+For version 1.17.0. The same guide is inside the app (**More**, then **Help and questions**), and [on its own page](https://unixuser101.github.io/mywayshelf/guide.html), with a search. For a list of everything it does, see the [README](README.md).
 
 - 📲 [Getting started](#getting-started): Put MyWayshelf on your home screen and add your first book.
 - 📘 [Your traveller's passport](#passport): Stamps, your world map, badges, World Heritage and World 100.
@@ -737,6 +737,31 @@ Weather comes from [Open-Meteo](https://open-meteo.com/), maps and place names f
 Your books live on your phone. A backup keeps them safe; a link, a file or a PDF shares one with someone else.
 
 <p><img src="img/guide/backup.webp" width="190" alt="Backup"> <img src="img/guide/share.webp" width="190" alt="Sharing"></p>
+
+<a id="two-phones"></a>
+
+### Two phones in step
+
+For two people who travel together: link your phones once, and what either of you adds or changes is on both. It works between Android and iPhone.
+
+1. Save a backup on both phones first, as below.
+2. On the first phone, go to **More** › **👫 Two phones in step**. Write your name, tick what to keep in step besides your books (photos, documents, tours, MyWay shelves, passport stamps), and tap **Make a code**.
+3. On the other phone, open the same page, write your name, put in the code and tap **Link this phone**. The code works once, for a day.
+4. Keep both open until they say they are in step. The first time sends every photo the other has not got, so use Wi-Fi.
+
+After that it looks after itself. Each phone catches up when MyWayshelf is open, a few seconds after a change. A change made with no signal goes when there is one. It cannot happen while MyWayshelf is closed.
+
+**If you both change the same trip,** both changes are kept. Only if you both change the very same words does the newer one win, and both are kept under **To put back**.
+
+**If both phones had the same book when you linked them,** the newer copy is used, with the diary entries and photos that only the other had.
+
+**Deleting a book deletes it on both.** The other phone can put it back for 30 days, under **To put back**.
+
+**To keep a book to yourself,** such as a surprise, hold your finger on it and choose **🔒 Only on this phone**. A new book is not sent while you are still writing it, so there is time to tick this at the foot of its page.
+
+Your names, pictures, nationalities, emergency cards, reminders, keys and backups stay your own. **Stop keeping them in step** ends the link, and both phones keep everything they have.
+
+> Everything is locked on your phones with a key only the two of them have. What passes it between them cannot read it, and keeps it only until the other phone has it. It is not a backup: keep those as well.
 
 ### Back up to your Google Drive
 
